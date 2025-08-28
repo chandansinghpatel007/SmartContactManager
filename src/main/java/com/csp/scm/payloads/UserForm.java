@@ -30,6 +30,6 @@ public class UserForm {
     @Pattern(regexp = "^[0-9]{10}$", message = "Phone number must be 10 digits")
     private String phoneNumber;
 
-    @Size(max = 250, message = "About section must not exceed 200 characters")
+    @Size(max = 250, message = "About section must not exceed 250 characters")
     private String about;
 }

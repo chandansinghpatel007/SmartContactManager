@@ -57,7 +57,7 @@ public class UserService {
     public User updateUser(User user,Integer userId){
         User findUser = userRepository.findById(userId)
         .orElseThrow(()-> new ResourceNotFoundException("User not found with id : "+userId));
-        //Update the fileds
+        //Update the fields
         findUser.setName(user.getName());
         findUser.setEmail(user.getEmail());
         findUser.setPassword(user.getPassword());

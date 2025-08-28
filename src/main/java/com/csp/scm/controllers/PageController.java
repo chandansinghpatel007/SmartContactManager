@@ -84,7 +84,7 @@ public class PageController {
         logger.info("User saved{}", saveUser);
         //Alert Message
         AlertMessage alertMessage = AlertMessage.builder()
-            .alertMessage("Registation Successfull")
+            .alertMessage("Registration Successful")
             .alertType(AlertType.green)
             .build();
         httpSession.setAttribute("alertMessage", alertMessage);
