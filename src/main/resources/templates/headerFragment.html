@@ -1,0 +1,36 @@
+<!--Common Header Navbar-->
+<div  data-th-fragment="navbar">
+    <nav class="bg-white border-gray-200 dark:bg-gray-900">
+        <div class="flex flex-wrap justify-between items-center mx-auto max-w-screen-xl p-4">
+            <a data-th-href="@{'/home'}" class="flex items-center space-x-3 rtl:space-x-reverse">
+                <img data-th-src="@{'/images/telephone.png'}" class="h-8" alt="SCM2.0 Logo" />
+                <span class="self-center text-2xl font-semibold whitespace-nowrap dark:text-white">SCM2.0</span>
+            </a>
+            <div class="flex items-center space-x-6">
+                <ul class="flex flex-row font-medium mt-0 space-x-8 rtl:space-x-reverse text-sm">
+                    <li>
+                        <a data-th-href="@{'/home'}" class="text-gray-900 dark:text-white hover:underline" aria-current="page">Home</a>
+                    </li>
+                    <li>
+                        <a data-th-href="@{'/service'}" class="text-gray-900 dark:text-white hover:underline">Service</a>
+                    </li>
+                    <li>
+                        <a data-th-href="@{'/contact'}" class="text-gray-900 dark:text-white hover:underline">Contact</a>
+                    </li>
+                    <li>
+                        <a data-th-href="@{'/about'}" class="text-gray-900 dark:text-white hover:underline">About</a>
+                    </li>
+                </ul>
+            </div>
+            <div class="flex items-center space-x-6 rtl:space-x-reverse">
+                <button id="change_theme_button" class="text-sm bg-gray-200 text-gray-500 dark:text-white dark:bg-gray-800">
+                <i class="fa-solid fa-circle-half-stroke"></i>
+                <span>Light</span>
+                </button>
+                <a data-th-href="@{'tel:5541251234'}" class="text-sm  text-gray-500 dark:text-white hover:underline">(555) 412-1234</a>
+                <a data-th-href="@{'/signup'}" class="text-sm  text-blue-600 dark:text-blue-500 hover:underline">Sign Up</a>
+                <a data-th-href="@{'/login'}" class="text-sm  text-blue-600 dark:text-blue-500 hover:underline">Login</a>
+            </div>
+        </div>
+    </nav>
+</div>
