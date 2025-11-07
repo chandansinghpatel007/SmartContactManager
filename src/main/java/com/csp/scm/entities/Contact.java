@@ -27,7 +27,7 @@ public class Contact {
     private String description;
     private boolean favorite = false;
 
-    //Maping
+    //Mapping
     @OneToMany(mappedBy = "contact",cascade = CascadeType.ALL,fetch = FetchType.EAGER)
     private List<SocialLink> socialLinks = new ArrayList<>();
 
